@@ -1,0 +1,108 @@
+.page {
+  padding: 5rem 2rem 3rem;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.inner {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--blue);
+  font-weight: 500;
+  transition: color 0.15s;
+}
+
+.back:hover {
+  color: var(--orange);
+}
+
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 2.5rem;
+  border: 1px solid var(--border);
+}
+
+.card h1 {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--blue-dark);
+  margin-bottom: 0.4rem;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  color: var(--text-light);
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+}
+
+.card h3 {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--blue-dark);
+  margin: 2rem 0 0.6rem;
+}
+
+.card h3:first-of-type {
+  margin-top: 0;
+}
+
+.card p {
+  font-size: 0.88rem;
+  color: var(--text);
+  margin-bottom: 0.4rem;
+  line-height: 1.7;
+}
+
+.card ul {
+  margin: 0.4rem 0 0.8rem 1.5rem;
+  font-size: 0.88rem;
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.card li {
+  margin-bottom: 0.2rem;
+}
+
+.card a {
+  color: var(--blue);
+  font-weight: 500;
+  transition: color 0.15s;
+}
+
+.card a:hover {
+  color: var(--orange);
+}
+
+.requisites {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.requisites p {
+  margin-bottom: 0.2rem;
+  font-size: 0.82rem;
+  color: var(--text-light);
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: 1.5rem;
+  }
+  .card h1 {
+    font-size: 1.4rem;
+  }
+}

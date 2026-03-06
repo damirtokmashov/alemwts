@@ -1,0 +1,74 @@
+.tariffs {
+  padding: 5rem 2rem;
+  background: var(--bg);
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.tableWrap {
+  overflow-x: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  font-size: 0.9rem;
+}
+
+.table thead {
+  background: var(--blue);
+}
+
+.table th {
+  padding: 0.9rem 1rem;
+  text-align: left;
+  color: var(--white);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.table tbody tr:nth-child(even) {
+  background: var(--bg);
+}
+
+.table tbody tr:hover {
+  background: rgba(27, 79, 138, 0.04);
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cityCell {
+  font-weight: 600;
+  color: var(--blue-dark);
+}
+
+.note {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.82rem;
+  color: var(--text-light);
+}
+
+@media (max-width: 640px) {
+  .table th,
+  .table td {
+    padding: 0.65rem 0.7rem;
+    font-size: 0.8rem;
+  }
+}
